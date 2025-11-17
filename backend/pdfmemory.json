@@ -1,0 +1,45 @@
+{
+  "pdfDocs": [
+    {
+      "id": 1763346271186,
+      "filename": "sanjan gowda resume 2025.pdf",
+      "text": "SANJAN GOWDA N J  \n+918618257141 | gowdasanjannj@gmail.com | Linkedin | Github | Bengaluru, Karnataka  \n  \nPROFESSIONAL SUMMARY  \n \nFinal-year Computer Science Engineering student passionate about AI and Full Stack Development. Skilled in \nbuilding intelligent, scalable applications and eager to apply problem-solving and technical expertise to deliver \ninnovative real-world solutions. Committed to continuous learning and professional growth as a software \nengineer. \n \nTECHNICAL SKILLS  \n \n• Programming Languages: Python, JavaScript, HTML, CSS, SQL  \n• Frameworks & Libraries: Flask, TensorFlow, Scikit-learn, React.js, NumPy, Pandas, Matplotlib \n• Web Technologies: RESTful APIs, JSON, AJAX, Bootstrap, Tailwind CSS \n• Databases: MySQL,MongoDB(basic) \n• Tools & Platforms: VS Code, Jupyter Notebook, Postman, Git, GitHub, Google Colab \n \nEDUCATION   \n \nBachelor of Engineering in Computer Science and engineering                2022 – 2026 \nGopalan College of Engineering and Management, VTUCGPA: 7.6/10 \n \nPre-University Education (PCMB)                                          2020 – 2022 \nSTG PU College, Karnataka state board, Score: 89.9% \n \nSSLC  \nR K Educational Institution, Karnataka state board, Score: 88.0%                              2019 – 2020                                                        \n \nPROJECT   \n   \nELISA – Emotionally Intelligent Voice Assistant                                                      July/2024 \nTech Stack: Python, TensorFlow, Flask, OpenAI API, Speech Recognition, Text-to-Speech (TTS) \n• Developed an AI-driven voice assistant capable of detecting and responding to user emotions in real \ntime. \n• Integrated Speech Emotion Recognition (SER), conversational AI, and TTS for natural voice \ninteraction. \n• Designed empathetic response logic to simulate human-like companionship during conversations. \n• Implemented modular Flask APIs ensuring smooth communication between emotion detection and \nvoice modules. \n \nCERTIFICATIONS \n \n• Machine Learning – Infosys Springboard \n• DBMS Fundamentals – Infosys Springboard \n• Generative AI – Infosys Springboard",
+      "summary": "- **Education & Background**: Sanjan is a final-year Computer Science Engineering student at Gopalan College, with a strong academic record (CGPA: 7.6/10) and a passion for AI and Full Stack Development.\n\n- **Technical Proficiency**: Proficient in programming languages like Python and JavaScript, and experienced with frameworks such as Flask and React.js, as well as tools like Git and Postman.\n\n- **Innovative Project**: Developed \"ELISA,\" an AI-driven voice assistant that detects and responds to user emotions in real-time, using technologies like TensorFlow and OpenAI API.\n\n- **Commitment to Growth**: Sanjan is dedicated to continuous learning and professional development in software engineering, evidenced by multiple certifications from Infosys Springboard in Machine Learning and AI.\n\n- **Contact Information**: Based in Bengaluru, Karnataka, Sanjan is reachable via phone or email, and has profiles on LinkedIn and GitHub for further networking and showcasing his work.",
+      "tone": "professional",
+      "emotion": {
+        "tone": "professional",
+        "emotion": "ambition",
+        "confidence": 85
+      },
+      "insights": {
+        "docType": "Resume",
+        "keywords": [
+          "Computer Science Engineering",
+          "AI",
+          "Full Stack Development",
+          "Python",
+          "JavaScript",
+          "Flask",
+          "TensorFlow",
+          "Emotionally Intelligent Voice Assistant",
+          "Machine Learning",
+          "Generative AI"
+        ],
+        "recommendations": [
+          "Pursue internships in AI or full stack development to gain practical experience.",
+          "Engage in collaborative projects to enhance teamwork and communication skills.",
+          "Continue learning advanced topics in AI and machine learning to stay updated.",
+          "Contribute to open-source projects to build a strong portfolio.",
+          "Network with professionals in the tech industry through LinkedIn and local meetups."
+        ]
+      },
+      "sections": [
+        {
+          "page": 1,
+          "summary": "1. Sanjan Gowda is a final-year Computer Science Engineering student with a focus on AI and Full Stack Development, skilled in various programming languages and frameworks.\n2. He has worked on a project called ELISA, an AI-driven voice assistant that detects user emotions and provides empathetic responses, utilizing technologies like Python and TensorFlow.\n3. Sanjan holds certifications in Machine Learning, DBMS Fundamentals, and Generative AI from Infosys Springboard, demonstrating his commitment to continuous learning in his field."
+        }
+      ],
+      "date": "2025-11-17T02:24:31.186Z"
+    }
+  ]
+}

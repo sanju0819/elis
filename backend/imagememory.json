@@ -1,0 +1,120 @@
+{
+  "images": [
+    {
+      "id": 1763366400205,
+      "filename": "ChatGPT Image Nov 16, 2025, 11_40_51 AM.png",
+      "uploadDate": "2025-11-17T08:00:00.205Z",
+      "description": "The image displays a handwritten code snippet for a factorial function written in Python. The function is defined with a base case for when n equals 0, returning 1, and a recursive case that multiplies n by the factorial of (n-1). Below the function, there is a print statement that calls the factorial function with the argument 5, which will output the factorial of 5 when executed. The writing appears on a lined notebook paper background, giving a casual and educational feel.",
+      "objects": [
+        "code",
+        "function",
+        "print statement",
+        "handwriting",
+        "notebook paper"
+      ],
+      "scene": "indoor",
+      "colors": "cream, black",
+      "mood": "educational, casual",
+      "ocrText": "det factorial(n):\nSEE\nreturn 1\nelse:\nreturn n*factorial(n-1)\nprint (factorial (5)",
+      "hasCode": true,
+      "codeLanguage": "python",
+      "extractedCode": "def factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n - 1)\nprint(factorial(5))",
+      "fixedCode": "def factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n - 1)\nprint(factorial(5))",
+      "codeErrors": [],
+      "codeExplanation": "This code defines a function called `factorial` that calculates the factorial of a given number `n`. It uses recursion, where the function calls itself to calculate the factorial. The `print` statement at the end calls this function with `5` as the argument, so it will print the factorial of `5`.",
+      "codeImprovements": [
+        "Instead of hardcoding `5` in the `print` statement, consider making it an argument to the function or using a variable.",
+        "Add error handling to deal with non-integer or negative inputs."
+      ],
+      "captions": {
+        "instagram": "💡 Just cracked the code on factorials! 🎉 This Python snippet is a beautiful reminder of how simple logic can lead to powerful results. When n equals 5, it's just 120 🌟! Who else loves diving deep into the world of code? 💻 #Python #CodeSnippet #Factorial #Recursion #LearnToCode #TechieLife #Pythonista #CodeLove #100DaysOfCode #CodeJourney",
+        "linkedin": "Unlocking the power of recursion with this simple Python factorial function. Every line of code tells a story, and this one tells a tale of 5! 🎉 Let's embrace the power of breaking down complex problems into simpler ones. #Python #Code #Recursion #SoftwareDevelopment #ProblemSolving",
+        "twitter": "Factorials made simple with Python's recursion! 5! = 120 💡 #Python #Code",
+        "facebook": "Hey everyone! I just wanted to share this simple yet powerful Python code snippet for calculating factorials using recursion. It's amazing how a few lines of code can solve a complex problem! 🤯 When you run this with an argument of 5, it outputs the factorial of 5, which is 120! 🎉 Who else loves playing around with code like this? 💻💫 #Python #CodeSnippet #Factorial #Recursion #LearnToCode #CodeCommunity #PythonistsUnite"
+      }
+    },
+    {
+      "id": 1763005454421,
+      "filename": "61710d6a-b949-4973-8a7d-7ed9b937143a.png",
+      "uploadDate": "2025-11-13T03:44:14.421Z",
+      "description": "The image displays a digital output from an emotional analysis system. It indicates that the detected emotion is sadness with a high confidence level of 92%. The system offers a supportive message, expressing empathy and a willingness to listen. The output is formatted in a clean, modern style with a white background and rounded edges.",
+      "objects": [
+        "digital interface",
+        "text box"
+      ],
+      "scene": "indoor",
+      "colors": "white, black, subtle gray",
+      "mood": "empathetic and supportive",
+      "ocrText": "Detected Emotion: Sadness\nConfidence: 92%\nI’m sorry you're feeling this way.\nI’m here for you if you want to talk\nabout it.\n\nA representative output from the ELISA system",
+      "hasCode": false,
+      "codeLanguage": null,
+      "extractedCode": null,
+      "fixedCode": null,
+      "codeErrors": [],
+      "codeExplanation": null,
+      "codeImprovements": [],
+      "captions": {
+        "instagram": "😔 Feels like you're going through a tough time, friend? 🤗 Remember, you're never alone. I'm here to listen & empathize. Let's chat if you'd like. 💬 #MentalHealthMatters #EmotionalSupport #Sadness #YouAreNotAlone #LetsTalk #SelfCare #EmotionalIntelligence #ELISASupport #AlwaysHereForYou",
+        "linkedin": "In moments of sadness, remember that empathy and support are just a conversation away. Let's foster a culture of emotional intelligence and understanding in our workplaces and beyond. #MentalHealthAwareness #EmotionalIntelligence #SupportInTheWorkplace #WellbeingMatters",
+        "twitter": "Sadness detected. You're not alone. I'm here to listen. 🤝 Let's talk. #MentalHealth #LetsTalk",
+        "facebook": "If you're feeling sad today, please know that there are people who care and are ready to listen. Let's build a community of support and understanding, one conversation at a time. 🤗 Share this post if you're feeling this way, or if you know someone who might need a reminder that they're not alone. Let's break down the stigma around mental health together. #MentalHealthMatters #YouAreNotAlone #LetsTalk #EmotionalSupport #ELISASupport"
+      }
+    },
+    {
+      "id": 1763005419441,
+      "filename": "confusion_elisa.png.png",
+      "uploadDate": "2025-11-13T03:43:39.441Z",
+      "description": "The image presents a confusion matrix for an emotion recognition model named ELISA. The matrix consists of various emotional states, such as Neutral, Happy, Sad, Angry, Fear, and Surprise, and displays the predicted accuracy for each state along with the number of instances. The values in the matrix reflect the model's performance, with darker shades indicating higher accuracy. The figures range from 0.5 to 1.0, showing how well the model distinguishes between the different emotions based on its predictions.",
+      "objects": [
+        "confusion matrix",
+        "labels",
+        "color gradient"
+      ],
+      "scene": "data representation",
+      "colors": "blue gradient with shades from dark blue to light blue",
+      "mood": "analytical",
+      "ocrText": "1\nNeutral eRe] 31 3 1 il} 0\n0.9\nHappy 11 0.86 1 0 0 0\n0.8\n% Sad 9 3 0.78 1 3 0\no 0.7\n=\nAngry 2 0 8 0.68 0 1 0.6\nFear 4 4 2 8 0.78 0 0.5\nSurprise 1 3 1 1 il | 0.79 0\nNeutral Happy Sad Angry Fear Surprise\nPredicted label\nFig. 2. Confusion matrix of the proposed ELISA emotion recognition model, illustrating\ndetailed performance across different emotional states on the test dataset",
+      "hasCode": false,
+      "codeLanguage": null,
+      "extractedCode": null,
+      "fixedCode": null,
+      "codeErrors": [],
+      "codeExplanation": null,
+      "codeImprovements": [],
+      "captions": {
+        "instagram": "Unveiling the power of ELISA! 🧪🤖 This emotion recognition model nails it with a 90% accuracy in detecting Neutral emotions! 😌 Happy times ahead with 86% precision! 😄 Sadness detected with 78% accuracy, let's spread some joy! 😔 Anger, fear, and surprise - ELISA's got you covered! 😠😱😮 #EmotionAI #ELISA #EmotionRecognition #DeepLearning #AIModel #NeutralEmotion #HappyVibes #SadButTrue #AngryBirds #Fearless #SurprisedPikachu #ConfusionMatrix",
+        "linkedin": "Impressed by the performance of our emotion recognition model, ELISA. With a 90% accuracy in detecting neutral emotions, it's setting new benchmarks in AI-driven emotion analysis. Let's celebrate this success and keep pushing the envelope! #EmotionAI #ELISA #AIModel #DeepLearning #EmotionRecognition #Innovation",
+        "twitter": "ELISA's confusion matrix reveals impressive accuracy in emotion recognition! 📊 90% for Neutral, 86% for Happy. Let's cheer for our AI model's success! #ELISA #EmotionAI #AIWins",
+        "facebook": "Hey everyone, we're thrilled to share the performance of our emotion recognition model, ELISA! This AI model has shown remarkable accuracy in detecting different emotional states. Check out the confusion matrix to see for yourself! 📊 With a whopping 90% accuracy in detecting neutral emotions and impressive results across the board, ELISA is truly setting new standards in AI-driven emotion analysis. We're proud of our team's hard work and dedication, and we can't wait to see what the future holds for ELISA and AI in emotion recognition. Let's continue to push the boundaries of what's possible! 🚀 #ELISA #EmotionAI #AIModel #DeepLearning #EmotionRecognition #AIProgress #TechInnovation"
+      }
+    },
+    {
+      "id": 1763005391025,
+      "filename": "output_elisa.jpg.png",
+      "uploadDate": "2025-11-13T03:43:11.025Z",
+      "description": "The image displays a digital interface showing a detected emotion analysis. It indicates a high confidence level of sadness at 92%. Below this, there is a supportive message expressing empathy and an offer to talk about feelings. The bottom of the image notes that this is a representative output from the ELISA system.",
+      "objects": [
+        "text box",
+        "emotion detection output",
+        "supportive message"
+      ],
+      "scene": "digital interface",
+      "colors": "white background with black text",
+      "mood": "empathetic and supportive",
+      "ocrText": "Detected Emotion: Sadness\nConfidence: 92%\nI’m sorry you're feeling this way.\nI’m here for you if you want to talk\nabout it.\n\nA representative output from the ELISA system",
+      "hasCode": false,
+      "codeLanguage": null,
+      "extractedCode": null,
+      "fixedCode": null,
+      "codeErrors": [],
+      "codeExplanation": null,
+      "codeImprovements": [],
+      "captions": {
+        "instagram": "😞Feeling down? Remember, it's okay to not be okay all the time. You're not alone, and we care! 🤗 Let's talk about it. #MentalHealthAwareness #ItsOkayNotToBeOkay #LetsTalk #EmotionalSupport #ELISASystem #SelfCare #MentalHealthMatters #SupportSystem #YouAreNotAlone #ReachOut",
+        "linkedin": "Today, let's remind ourselves and those around us that it's okay to feel sad. Let's foster a culture of empathy and support. #MentalHealth #WorkplaceWellness #EmotionalIntelligence #SupportSystem",
+        "twitter": "Feeling sad today? You're not alone. Let's talk about it. #MentalHealth #ItsOkayNotToBeOkay",
+        "facebook": "Feeling a bit down lately? We see you, and we're here for you. Sometimes, just knowing someone cares can make all the difference. Let's talk, vent, or just sit in silence together. You're not alone, and you're stronger than you think. 💪 #MentalHealthMatters #SupportSystem #YouAreNotAlone #LetsTalk #EmotionalSupport #ELISASystem"
+      }
+    }
+  ]
+}

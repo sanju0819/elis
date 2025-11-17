@@ -1,0 +1,193 @@
+/* Voice Assistant Container */
+.va-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #000;
+  cursor: pointer;
+}
+
+/* Animation Container */
+.wave-container {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+/* Center Interface */
+.va-center {
+  position: absolute;
+  bottom: 8%;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  color: white;
+  z-index: 2;
+  width: 90%;
+  max-width: 600px;
+}
+
+/* Top Controls */
+.va-top-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.va-toggle-btn,
+.va-clear-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.va-toggle-btn:hover,
+.va-clear-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.va-toggle-btn:active,
+.va-clear-btn:active {
+  transform: scale(0.98);
+}
+
+/* Status Text */
+.va-status {
+  color: #aaa;
+  font-size: 1rem;
+  margin-top: 0.3rem;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+}
+
+/* Voice Indicator */
+.va-voice-indicator {
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 0.5rem;
+  font-weight: 400;
+}
+
+/* Speech Bubbles */
+.va-bubble {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 3px solid #fff;
+  color: #eee;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+  max-width: 480px;
+  width: 80%;
+  text-align: left;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  animation: slideUp 0.3s ease-out;
+}
+
+.va-bubble-reply {
+  background: rgba(255, 255, 255, 0.05);
+  border-left-color: #888;
+  color: #ccc;
+}
+
+/* Animations */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .va-center {
+    width: 95%;
+    bottom: 5%;
+  }
+
+  .va-top-controls {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .va-toggle-btn,
+  .va-clear-btn {
+    width: 100%;
+    padding: 10px 16px;
+  }
+
+  .va-bubble {
+    width: 90%;
+    font-size: 0.9rem;
+    padding: 0.9rem 1rem;
+  }
+
+  .va-status {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .va-bubble {
+    width: 95%;
+    padding: 0.8rem;
+  }
+
+  .va-top-controls {
+    gap: 6px;
+  }
+
+  .va-toggle-btn,
+  .va-clear-btn {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+}
+
+/* Loading State */
+.va-container.loading .wave-container {
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+/* Accessibility */
+.va-toggle-btn:focus,
+.va-clear-btn:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.5);
+  outline-offset: 2px;
+}
+
+/* Disable text selection on container */
+.va-container {
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+/* Allow text selection in bubbles */
+.va-bubble {
+  user-select: text;
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+}

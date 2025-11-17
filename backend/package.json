@@ -1,0 +1,51 @@
+{
+  "name": "elisa-voice-assistant-backend",
+  "version": "2.0.0",
+  "type": "module",
+  "main": "server.js",
+  "description": "ELISA AI Voice Assistant Backend - Enhanced with Real-time Data, ElevenLabs TTS, and Multilingual Support",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": [
+    "voice-assistant",
+    "ai",
+    "elevenlabs",
+    "multilingual",
+    "real-time-data",
+    "tts",
+    "speech-recognition"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.13.2",
+    "body-parser": "^2.2.0",
+    "child_process": "^1.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "fs": "^0.0.1-security",
+    "luxon": "^3.7.2",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
+    "node-gtts": "^2.0.2",
+    "path": "^0.12.7",
+    "pdf-image-extractor": "^2.0.8",
+    "pdf-parse": "^1.1.4",
+    "pdf2pic": "^3.2.0",
+    "sharp": "^0.34.5",
+    "tesseract.js": "^6.0.1",
+    "vm2": "^3.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
