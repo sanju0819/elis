@@ -1,23 +1,55 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
-
-# testing
-/coverage
-
-# production
-/build
-
-# misc
-.DS_Store
+# ============================
+# 🌐 ENVIRONMENT VARIABLES
+# ============================
+.env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
+# ============================
+# 📦 DEPENDENCIES
+# ============================
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# ============================
+# 📁 BUILD OUTPUT
+# ============================
+build/
+dist/
+frontend/build/
+frontend/dist/
+backend/uploads/
+backend/temp/
+
+# ============================
+# 🖼 FILE UPLOADS / TEMP DATA
+# ============================
+uploads/
+temp/
+backend/uploads/
+backend/temp/
+
+# ============================
+# 🤖 MEMORY FILES (OPTIONAL)
+# ============================
+backend/memory.json
+backend/voice_memory.json
+backend/pdfmemory.json
+backend/imagememory.json
+
+# If you want memory to reset after restart, keep ignored
+# Remove above lines if you want to track memory in repo
+
+# ============================
+# ⚙️ SYSTEM / MISC FILES
+# ============================
+.DS_Store
+Thumbs.db
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
