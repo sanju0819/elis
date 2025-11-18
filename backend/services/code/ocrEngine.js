@@ -8,12 +8,17 @@ import fetch from "node-fetch";
 import fs from "fs";
 import path from "path";
 import pdf from "pdf-parse";
+import dotenv from "dotenv";
+dotenv.config();
 
 // ======================================================================
-// 🔑 Vision Model Configuration (Updated)
+// 🔑 Vision Model Configuration (Updated & Secured)
 // ======================================================================
-const OPENROUTER_KEY = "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";
+const OPENROUTER_KEY = process.env.OPENROUTER_OCR_KEY;
+console.log("OCR Key Loaded:", !!OPENROUTER_KEY);
+
 const VISION_MODEL = "qwen/qwen2-vl-7b-instruct:free";
+
 
 // ======================================================================
 // 🖼 Image Preprocessing (Optional - works without sharp)

@@ -22,5 +22,13 @@
   {
     "role": "assistant",
     "content": "Hello again! It's always nice to see your messages. How are you doing today?"
+  },
+  {
+    "role": "user",
+    "content": "hello"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi there! It’s lovely to hear from you again. How's everything going?"
   }
 ]

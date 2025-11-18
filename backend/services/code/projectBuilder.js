@@ -1,19 +1,12 @@
-// ======================================================================
-// 🚀 Project Builder - Multi-file Project Generator (PRODUCTION READY)
-// ======================================================================
-// ✅ Auto-Retry (3 attempts)
-// ✅ Automatic Model Fallback
-// ✅ Connection error protection (ENOTFOUND, ECONNRESET, timeouts)
-// ✅ Rate limit handling
-// ✅ Comprehensive error recovery
-// ======================================================================
-
 import fetch from "node-fetch";
+import dotenv from "dotenv";
+dotenv.config();
 
 // ======================================================================
-// 🔑 AI Configuration
+// 🔑 AI Configuration (Secured)
 // ======================================================================
-const OPENROUTER_KEY = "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";
+const OPENROUTER_KEY = process.env.PROJECT_BUILDER_KEY;
+console.log("Project Builder Key Loaded:", !!OPENROUTER_KEY);
 
 // Model fallback chain (primary → backup)
 const MODELS = [
@@ -21,6 +14,7 @@ const MODELS = [
   "qwen/qwen-2.5-7b-instruct:free",
   "google/gemini-flash-1.5-8b:free"
 ];
+
 
 // ======================================================================
 // 🤖 Robust AI Caller with Retry & Fallback

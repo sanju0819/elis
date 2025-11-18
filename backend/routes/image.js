@@ -14,10 +14,11 @@ import { exec } from "child_process";
 
 const router = express.Router();
 
-// ======================================================================
-// 🔑 API KEY (Embedded)
-// ======================================================================
-const OPENROUTER_KEY = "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";
+import dotenv from "dotenv";
+dotenv.config();
+
+// 🔑 API KEY (SAFE via .env)
+const OPENROUTER_KEY = process.env.OPENROUTER_KEY_VISION;
 
 // Models
 const MODEL_VISION = "openai/gpt-4o-mini"; // Primary for vision, OCR, code

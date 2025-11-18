@@ -5,10 +5,11 @@
 
 import fetch from "node-fetch";
 
-// ======================================================================
-// 🔑 Free OpenRouter Models (Updated with working API key)
-// ======================================================================
-const OPENROUTER_KEY = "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";
+import dotenv from "dotenv";
+dotenv.config();
+
+const OPENROUTER_KEY = process.env.OPENROUTER_KEY_CODE;
+
 
 const MODELS = [
   {

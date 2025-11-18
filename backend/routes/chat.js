@@ -14,27 +14,28 @@ dotenv.config();
 const router = express.Router();
 
 // ----------------------------------------------------------------------
-// 🔑 EMBEDDED API KEYS
+// 🔑 ENV-BASED API KEYS (SAFE FOR GITHUB)
 // ----------------------------------------------------------------------
 const EMBEDDED_MODELS = [
   {
     name: "alibaba/tongyi-deepresearch-30b-a3b:free",
-    key: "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"
+    key: process.env.OPENROUTER_KEY_1
   },
   {
     name: "moonshotai/kimi-k2:free",
-    key: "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"
+    key: process.env.OPENROUTER_KEY_2
   },
   {
     name: "mistralai/mistral-small-3.1-24b-instruct:free",
-    key: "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"
+    key: process.env.OPENROUTER_KEY_3
   }
 ];
 
-const NEWS_API_KEY = "pub_cd0ec16461704071ba55ed8062922edb";
-const YOUTUBE_API_KEY = "AIzaSyDwdnHHPPhgDFn2xN3V_sx0ym7QFPbxczs";
-const GOLDAPI_KEY = "goldapi-crtiismhu2xte1-io";
-const HOLIDAY_API_KEY = "32496c55daa3454db67c9baf80d82cf4";
+const NEWS_API_KEY = process.env.NEWS_API_KEY;
+const YOUTUBE_API_KEY = process.env.YOUTUBE_API_KEY;
+const GOLDAPI_KEY = process.env.GOLDAPI_KEY;
+const HOLIDAY_API_KEY = process.env.HOLIDAY_API_KEY;
+
 
 // ----------------------------------------------------------------------
 // 🧠 Persistence Files

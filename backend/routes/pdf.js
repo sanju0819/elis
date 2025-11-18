@@ -23,10 +23,15 @@ const __dirname = path.dirname(__filename);
 // ======================================================================
 // 🔑 API CONFIGURATION (TRIPLE MODEL STRATEGY)
 // ======================================================================
-const OPENROUTER_KEY = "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";
-const XAI_API_KEY = process.env.XAI_API_KEY || "xai-i5HdKbEIN9eSCRPDBINvpiQIGlHCovNjwkw7aHZvSXDlHKB5lxL9d9vJMgJOSjom6JJS0PmLLB5KhhVH";
-const ELEVENLABS_API_KEY = "YOUR_ELEVENLABS_KEY_HERE";
-const ELEVENLABS_VOICE_ID = "Nhs7eitvQWFTQBsf0yiT";
+import dotenv from "dotenv";
+dotenv.config();
+
+// PDF Module API Keys (from .env)
+const OPENROUTER_KEY = process.env.OPENROUTER_KEY_PDF;
+const XAI_API_KEY = process.env.XAI_API_KEY;
+const ELEVENLABS_API_KEY = process.env.ELEVENLABS_API_KEY;
+const ELEVENLABS_VOICE_ID = process.env.ELEVENLABS_VOICE_ID;
+
 
 const MODEL_GPT4_MINI = "openai/gpt-4o-mini";
 const MODEL_DEEPSEEK = "deepseek/deepseek-chat-v3.1:free";

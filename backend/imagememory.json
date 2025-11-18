@@ -1,6 +1,36 @@
 {
   "images": [
     {
+      "id": 1763462545680,
+      "filename": "IMG_7910.JPG",
+      "uploadDate": "2025-11-18T10:42:25.680Z",
+      "description": "A young man stands on a rocky surface, looking down with a calm demeanor. He is wearing a light-colored hoodie and black pants, complemented by sporty shoes. In the background, a majestic waterfall cascades down rocky cliffs, surrounded by lush greenery. The scene is misty, suggesting a cool and damp atmosphere, with water droplets visible in the air.",
+      "objects": [
+        "man",
+        "waterfall",
+        "rocks",
+        "trees",
+        "shoes"
+      ],
+      "scene": "outdoor/nature",
+      "colors": "green, white, gray, brown",
+      "mood": "serene and contemplative",
+      "ocrText": "A EB 2x . bo 3\ne° : yd 20% . : \"4\nCa. Se - - ~ x\n© oh Shar |\n*5 b. & .- - » - ~\nRIN ON Ast\na — x se\nBo VAG 32h i)\n« » Sr Roe :\n- q Si CTY Ad\n, a - » -\n. x = -3 . > oe.\nof Gaia\n< fa gal od\nNG = :\n- ok. 8 i\n- TE Ty, h 9\npn MY . Pa df LR n , : ~\n5 . o - Jem ,\n* - No Po 5 po yr rey =\nF ~dy ER : R, i, |\nLI :\nnS Fe\nhy! “5 4\nPN : NA\non ‘ : \\ 5\nrr Pan a. ~ath i. B\n\\ \"a STAN LY\n-~ >» = y y\nCRESS |\n‘ ew\n- » bef » El ~ a\noR > Cd. eY p\n. ~ - i\n. -» \\ ]\n. did 7 on ’ \\ wr »\nLD PN Sy . r\n-» . ) :\n» E » Fa . N L\n* YY pt . - k EN\nSExy Vy\n<td |\n. XS /\n5 7\nyo Sat ~<t “ve\nv5 TRU \\\na pT\n= 5 - . < ww ye —. 2\nI Aa - od <p a0 a\noy R po EL a -® a Be §\nSan NS Ea - = mt \\\n-- . 3 * at ~ E 4 < 2\n- ; - ~~\nFLA . Saf .? » \" - )\nPE A a an : >\na te i EY ARE\nREE e ds ST\n~ Bt er ws Nas 5 hy\nree J “or 7 gE Sig > Noor\nme et eo a se aS. 4 a Fe > A R) Pl\nre - z* - be ‘ » ’ > 4 N\\ [- . - \"BR ’ 3 a\nSIs Pa ey NRE Tn\n” nd hs = SAL x Ay N Pa : Ne oo TER\n” a 7 x3 a - | - > TS ;\n— EPs RN Ny ~ 4 > Li Ny \"LY <\nAx oY ) RAT th\n0 LADEN NERS\n“¥ we. = ‘a FN ve \\ ag 25 \"Baten =\ni ~ 9 > SON {7 AVES\n' A ~ 34 RN 5 - 5 fs a 8\n> : —l - : - = » wis ~ ES\nre oe\" Ta : ° - 2 Te TE. ™ - * Nm\n& : ; Tere # MEN 3 eS\n’ 4 - a\n. OS JN O CSE\n——— . \" N Ho a - J :\nN way -~ ) ~ A he Lo 5 2) -\nAT 2 bn a SE, Tn. SRA\nTAT 7 Aa LA \\ Pl od 3 id 4 : Ya EA\nNI SRN a - ht : { BA - = ay =~\nHH aa . NY - . ‘ 3 SN . \\ Th NN \\ |\nSEY a NERA. © QURENRSERN TL\nRBS N/A 2 “ Ki a & 3 , ¥ vad 9 SZ ) CEI Ro of \\ PY : SMES\nINA #L dial &, : 3d A, iL ly an oe EA 2 F , Ys ’ Cw\nSAE on (SER Pg 0, AA amit ONSEN\n\\ a 9g [813 BY 7; oe fa 2 I 7% A ww) > 2 aX\nHi AT A hm é Lisa TGS\n2A ANI SE : Gas v > 0 Haier re 57 233 e. i - ki ath . EX > a5\nSa a Gi fs NT Ss SRR 3 AS ©\na eB A ur RIE eT an Ra Sa ARERR - -\nLRT erin gl SAV le TIER i TA TA Lai INT",
+      "hasCode": false,
+      "codeLanguage": null,
+      "extractedCode": null,
+      "fixedCode": null,
+      "codeErrors": [],
+      "codeExplanation": null,
+      "codeImprovements": [],
+      "captions": {
+        "instagram": "🌊🏞️ Standing tall, yet still... 🧘‍♂️ Reflection in the mist, waterfall's whisper my only guest. Nature's therapy in full effect! 💚 #NatureLovers #WaterfallVibes #MindfulMoments #SereneScenery #EarthLovers #HikingAdventures #ExploreNature #WaterfallWanderlust #CalmInNature #OneWithNature",
+        "linkedin": "Finding perspective and clarity in the most unexpected places. It's not just about the destination, but the journey and the lessons learned along the way. #MotivationMonday #LeadershipLessons #NatureInsights",
+        "twitter": "Calm in chaos. Waterfall's whisper reminding me to pause, breathe, and just be. 🌊 #NatureTherapy #MindfulMoments",
+        "facebook": "Went for a hike today and stumbled upon this breathtaking waterfall. The mist, the sound, the sheer power of nature - it's moments like these that make you appreciate the beauty around us. It's a reminder to slow down, take it all in, and just be present. Who else loves finding hidden gems like this? Share your favorite nature spots below! 🌿🏞️"
+      }
+    },
+    {
       "id": 1763366400205,
       "filename": "ChatGPT Image Nov 16, 2025, 11_40_51 AM.png",
       "uploadDate": "2025-11-17T08:00:00.205Z",
@@ -16,16 +46,13 @@
       "colors": "cream, black",
       "mood": "educational, casual",
       "ocrText": "det factorial(n):\nSEE\nreturn 1\nelse:\nreturn n*factorial(n-1)\nprint (factorial (5)",
-      "hasCode": true,
-      "codeLanguage": "python",
-      "extractedCode": "def factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n - 1)\nprint(factorial(5))",
-      "fixedCode": "def factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n - 1)\nprint(factorial(5))",
+      "hasCode": false,
+      "codeLanguage": null,
+      "extractedCode": null,
+      "fixedCode": null,
       "codeErrors": [],
-      "codeExplanation": "This code defines a function called `factorial` that calculates the factorial of a given number `n`. It uses recursion, where the function calls itself to calculate the factorial. The `print` statement at the end calls this function with `5` as the argument, so it will print the factorial of `5`.",
-      "codeImprovements": [
-        "Instead of hardcoding `5` in the `print` statement, consider making it an argument to the function or using a variable.",
-        "Add error handling to deal with non-integer or negative inputs."
-      ],
+      "codeExplanation": null,
+      "codeImprovements": [],
       "captions": {
         "instagram": "💡 Just cracked the code on factorials! 🎉 This Python snippet is a beautiful reminder of how simple logic can lead to powerful results. When n equals 5, it's just 120 🌟! Who else loves diving deep into the world of code? 💻 #Python #CodeSnippet #Factorial #Recursion #LearnToCode #TechieLife #Pythonista #CodeLove #100DaysOfCode #CodeJourney",
         "linkedin": "Unlocking the power of recursion with this simple Python factorial function. Every line of code tells a story, and this one tells a tale of 5! 🎉 Let's embrace the power of breaking down complex problems into simpler ones. #Python #Code #Recursion #SoftwareDevelopment #ProblemSolving",

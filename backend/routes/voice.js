@@ -13,35 +13,35 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const router = Router();
 
-// ===================================================
-// 🔑 API MODELS & KEYS
-// ===================================================
+import dotenv from "dotenv";
+dotenv.config();
+
 const EMBEDDED_MODELS = [
   {
     name: "openai/gpt-4o-mini",
-    key: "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",
+    key: process.env.VOICE_MODEL_KEY_1,
     priority: 1
   },
   {
     name: "openai/gpt-4o",
-    key: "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",
+    key: process.env.VOICE_MODEL_KEY_2,
     priority: 2
   },
   {
     name: "google/gemini-2.0-flash-exp:free",
-    key: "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",
+    key: process.env.VOICE_MODEL_KEY_3,
     priority: 3
   },
   {
     name: "mistralai/mistral-small-3.1-24b-instruct:free",
-    key: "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",
+    key: process.env.VOICE_MODEL_KEY_4,
     priority: 4
   }
 ];
 
-const NEWS_API_KEY = "pub_cd0ec16461704071ba55ed8062922edb";
-const YOUTUBE_API_KEY = "AIzaSyDwdnHHPPhgDFn2xN3V_sx0ym7QFPbxczs";
-const ELEVENLABS_API_KEY = process.env.ELEVENLABS_API_KEY || "";
+const NEWS_API_KEY = process.env.NEWS_API_KEY;
+const YOUTUBE_API_KEY = process.env.YOUTUBE_API_KEY;
+const ELEVENLABS_API_KEY = process.env.ELEVENLABS_API_KEY;
 
 const VOICES = {
   english: { 
